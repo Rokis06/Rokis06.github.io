@@ -1,0 +1,350 @@
+
+/* 9 laboratorinis darbas - CSS */
+
+/* Pagrindines spalvos */
+:root {
+  --accent-color: #8b1e3f;
+  --heading-color: #71152e;
+  --default-color: #34343b;
+}
+
+/* Svetaines sriftas ir fonas */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #34343b;
+  background-color: #fff8fa;
+}
+
+/* Antrasciu stilius */
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #71152e;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h1 { font-size: 52px; }
+h2 { font-size: 38px; }
+h3 { font-size: 28px; }
+h4 { font-size: 22px; }
+h5 { font-size: 19px; }
+h6 { font-size: 17px; }
+
+/* Pastraipos */
+p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #45404a;
+  margin-bottom: 20px;
+}
+
+/* Visu sekciju fonas */
+.main > section {
+  background-color: #fff8fa;
+}
+
+/* Kas antros sekcijos fonas */
+.main > section:nth-of-type(even) {
+  background-color: #ffffff;
+}
+
+/* Sekciju pavadinimai */
+.section-title h2 {
+  color: #71152e;
+  font-size: 38px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Linija po pavadinimu */
+.section-title h2::after {
+  background-color: #a32850;
+  height: 5px;
+  width: 70px;
+}
+
+/* Pagrindinio puslapio vardas */
+.hero h2 {
+  color: #71152e;
+  font-size: 64px;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px #ffffff;
+}
+
+.hero p {
+  color: #71152e;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+/* Nuorodos */
+a {
+  color: #8b1e3f;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #c43b68;
+}
+
+/* Mygtukai */
+.btn, button {
+  background-color: #8b1e3f;
+  color: white;
+  border-radius: 12px;
+  padding: 12px 24px;
+  border: 2px solid #8b1e3f;
+  transition: all 0.3s ease;
+}
+
+.btn:hover, button:hover {
+  background-color: #b52d56;
+  color: white;
+  border-color: #b52d56;
+  transform: translateY(-2px);
+}
+
+.btn:active, button:active {
+  background-color: #591126;
+  transform: scale(0.97);
+}
+
+/* Navigacijos mygtukai */
+.navmenu a:hover,
+.navmenu .active {
+  background-color: #8b1e3f;
+  color: white;
+  border-radius: 15px;
+}
+
+/* Patirties skiltis */
+.resume .resume-item {
+  border-left: 4px solid #8b1e3f;
+  padding: 18px;
+  margin-bottom: 20px;
+  background-color: #fff0f4;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #71152e20;
+}
+
+/* Projektu paveiksleliai */
+.portfolio .portfolio-item img {
+  border-radius: 15px;
+  border: 3px solid #8b1e3f;
+  box-shadow: 0 5px 15px #71152e30;
+}
+
+/* Paslaugu lentele */
+.services table {
+  border: 2px solid #8b1e3f;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Apie mane skiltis */
+#about {
+  padding-top: 90px;
+  padding-bottom: 100px;
+}
+
+.about .content {
+  background-color: #fff0f4;
+  padding: 30px;
+  border-radius: 18px;
+  border-left: 5px solid #8b1e3f;
+  box-shadow: 0 6px 18px #71152e25;
+}
+
+/* Patirtis */
+#resume {
+  padding-top: 95px;
+  padding-bottom: 105px;
+}
+
+.resume .resume-item {
+  margin-top: 15px;
+  margin-bottom: 25px;
+  padding: 24px;
+  border-radius: 18px;
+}
+
+/* Projektai */
+#portfolio {
+  padding-top: 90px;
+  padding-bottom: 100px;
+}
+
+.portfolio .portfolio-item {
+  padding: 12px;
+  margin-bottom: 20px;
+  background-color: #fff0f4;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px #71152e25;
+}
+
+/* 5 uzduotis - du papildomi komponentai */
+
+/* 1. Igudziu progreso juostos */
+.skills .progress .progress-bar-wrap {
+  background-color: #f3d6df;
+  height: 18px;
+  border-radius: 12px;
+  border: 1px solid #a32850;
+  box-shadow: 0 3px 8px #71152e30;
+  overflow: hidden;
+}
+
+.skills .progress .progress-bar {
+  background: linear-gradient(90deg, #71152e, #d84b79);
+  height: 100%;
+  border-radius: 12px;
+  transition: width 1s ease;
+}
+
+/* 2. Mygtukas i virsu */
+#scroll-top {
+  background-color: #71152e;
+  width: 55px;
+  height: 55px;
+  border-radius: 18px;
+  border: 2px solid #e9b6c5;
+  box-shadow: 0 5px 15px #71152e55;
+  transition: all 0.3s ease;
+}
+
+#scroll-top:hover {
+  background-color: #a32850;
+  border-radius: 50%;
+  transform: scale(1.15);
+  box-shadow: 0 8px 22px #71152e70;
+}
+
+#scroll-top i {
+  color: white;
+  font-size: 25px;
+}
+
+/* 9 LD papildoma uzduotis - lentele */
+
+/* Lenteles isvaizda */
+.services table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 2px solid #8b1e3f;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px #71152e30;
+  margin-bottom: 30px;
+}
+
+/* Antrastine eilute */
+.services table thead th {
+  background-color: #71152e;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 18px;
+  text-align: center;
+  border-color: #8b1e3f;
+}
+
+/* Langeliu tarpai ir lygiavimas */
+.services table tbody td {
+  padding: 16px;
+  text-align: center;
+  vertical-align: middle;
+  border-color: #e9b6c5;
+}
+
+/* Zebra efektas */
+.services table tbody tr:nth-child(odd) td {
+  background-color: #fff0f4;
+}
+
+.services table tbody tr:nth-child(even) td {
+  background-color: #ffffff;
+}
+
+/* Eilutes hover efektas */
+.services table tbody tr:hover td {
+  background-color: #f4bfd0;
+  transition: background-color 0.3s ease;
+}
+
+/* 9 LD papildoma uzduotis - sarasai */
+
+/* Nenumeruotas sarasas */
+.services ul {
+  list-style: none;
+  padding-left: 15px;
+}
+
+.services ul > li {
+  position: relative;
+  padding: 10px 15px 10px 30px;
+  margin-bottom: 8px;
+  background-color: #fff0f4;
+  border-radius: 10px;
+}
+
+/* Vyšninis zenkliukas */
+.services ul > li::before {
+  content: "◆";
+  position: absolute;
+  left: 8px;
+  color: #8b1e3f;
+  font-size: 15px;
+}
+
+/* Idetinis sarasas */
+.services ul ul {
+  margin-top: 10px;
+  padding-left: 15px;
+}
+
+.services ul ul > li {
+  background-color: #f3d6df;
+  font-size: 15px;
+  border-left: 3px solid #a32850;
+}
+
+.services ul ul > li::before {
+  content: "➤";
+  color: #a32850;
+}
+
+/* Numeruotas sarasas */
+.services ol {
+  list-style: none;
+  counter-reset: zingsnis;
+  padding-left: 0;
+}
+
+.services ol > li {
+  counter-increment: zingsnis;
+  position: relative;
+  background-color: #fff0f4;
+  border-radius: 10px;
+  padding: 12px 15px 12px 55px;
+  margin-bottom: 10px;
+}
+
+/* Numeracija su CSS counter */
+.services ol > li::before {
+  content: counter(zingsnis);
+  position: absolute;
+  left: 10px;
+  top: 8px;
+  width: 32px;
+  height: 32px;
+  background-color: #8b1e3f;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 32px;
+  font-weight: bold;
+}
