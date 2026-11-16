@@ -348,3 +348,424 @@ a:hover {
   line-height: 32px;
   font-weight: bold;
 }
+
+/* 10 LD - Kompetenciju pazangos modulis */
+
+#kompetencijos {
+  padding: 90px 0 110px;
+  background-color: #fff8fa;
+}
+
+/* Pagrindinis modulio blokas */
+.kompetenciju-modulis {
+  padding: 35px;
+  background-color: #ffffff;
+  border: 2px solid #e9b6c5;
+  border-radius: 22px;
+  box-shadow: 0 8px 25px #71152e20;
+}
+
+.kompetenciju-modulis > h3 {
+  text-align: center;
+  color: #71152e;
+  margin-bottom: 10px;
+}
+
+.kompetenciju-modulis > p {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+/* Triju stulpeliu lenta */
+.kanban-lenta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+/* Kategoriju stulpeliai */
+.kanban-stulpelis {
+  background-color: #fff5f7;
+  border: 1px solid #e9b6c5;
+  border-radius: 16px;
+  padding: 18px;
+  min-width: 0;
+  min-height: 380px;
+}
+
+/* Stulpeliu pavadinimai */
+.kanban-stulpelis > h4 {
+  text-align: center;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+/* Planuojama */
+.planuojama > h4 {
+  background-color: #fce2b6;
+  color: #70420d;
+  border-bottom: 4px solid #c78325;
+}
+
+/* Mokomasi */
+.mokomasi > h4 {
+  background-color: #f3d6df;
+  color: #71152e;
+  border-bottom: 4px solid #a32850;
+}
+
+/* Atlikta */
+.atlikta > h4 {
+  background-color: #d8f0df;
+  color: #205b36;
+  border-bottom: 4px solid #399259;
+}
+
+/* Igudziu korteles */
+.igudzio-kortele {
+  background-color: #ffffff;
+  border: 1px solid #e9b6c5;
+  border-left: 5px solid #8b1e3f;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px #71152e18;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Korteles efektas */
+.igudzio-kortele:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #71152e35;
+}
+
+.igudzio-kortele h5 {
+  font-size: 18px;
+  color: #71152e;
+  margin-bottom: 10px;
+}
+
+.igudzio-kortele p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* XP zenkliukas */
+.igudzio-kortele span {
+  display: inline-block;
+  background-color: #8b1e3f;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Prisitaikymas mazesniems ekranams */
+@media (max-width: 992px) {
+  .kanban-lenta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .kanban-lenta {
+    grid-template-columns: 1fr;
+  }
+
+  .kompetenciju-modulis {
+    padding: 18px;
+  }
+}
+
+
+/* 10 LD - XP ir statistikos modulis */
+
+/* XP informacijos korteles */
+.xp-rodikliai,
+.xp-statistika {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.xp-kortele,
+.stat-kortele {
+  background: #fff0f4;
+  border: 2px solid #e9b6c5;
+  border-radius: 16px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 5px 15px #71152e20;
+}
+
+.xp-kortele h4,
+.stat-kortele h4 {
+  color: #71152e;
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.xp-kortele strong,
+.stat-kortele strong {
+  color: #8b1e3f;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+/* Progreso juostos blokas */
+.xp-progresas {
+  background: #fff8fa;
+  border: 2px solid #e9b6c5;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.xp-progresas h4 {
+  color: #71152e;
+  font-size: 22px;
+}
+
+.xp-progresas p {
+  margin-bottom: 10px;
+}
+
+/* Progreso juosta */
+.xp-juosta {
+  width: 100%;
+  height: 24px;
+  background: #f3d6df;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #a32850;
+}
+
+/* Uzpildyta progreso dalis */
+.xp-uzpildymas {
+  width: 90%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #71152e,
+    #a32850,
+    #d84b79
+  );
+  border-radius: 20px;
+}
+
+.xp-pastaba {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Prisitaikymas telefonams */
+@media (max-width: 768px) {
+  .xp-rodikliai,
+  .xp-statistika {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 10 LD - Animuotas gradientinis fonas */
+
+#services {
+  background: linear-gradient(
+    120deg,
+    #fff0f4,
+    #f5b8cc,
+    #ffffff,
+    #e9a0ba,
+    #fff0f4
+  );
+
+  background-size: 400% 400%;
+  animation: vysninisFonas 8s ease infinite;
+}
+
+/* Gradiento judejimo animacija */
+@keyframes vysninisFonas {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Turinys lieka aiskiai matomas */
+#services .container {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #services {
+    animation: none;
+  }
+}
+
+/* ===================================== */
+/* 10 LD - CSS FIGUROS IR ANIMACIJOS     */
+/* ===================================== */
+
+/* Figuru sekcija */
+.css-figuros {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 40px;
+}
+
+.css-figuros h3 {
+  color: #71152e;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Figuru isdestymas */
+.figuru-konteineris {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+/* Figuru korteles */
+.figuru-konteineris .figuros-blokas {
+  background-color: #fff0f4;
+  border: 2px solid #e9b6c5;
+  border-radius: 20px;
+  padding: 35px;
+  width: 240px;
+  min-height: 220px;
+  box-shadow: 0 6px 18px #71152e25;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.figuros-blokas h4 {
+  color: #71152e;
+  font-size: 18px;
+  margin: 0;
+}
+
+/* ===================================== */
+/* 1 FIGURA - BESISUKANTIS ZIEDAS        */
+/* ===================================== */
+
+.besisukantis-ziedas {
+  width: 90px;
+  height: 90px;
+
+  border: 12px solid #e9b6c5;
+  border-top: 12px solid #71152e;
+  border-right: 12px solid #a32850;
+  border-radius: 50%;
+
+  animation: sukimasis 2s linear infinite;
+}
+
+/* Sukimosi animacija */
+@keyframes sukimasis {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ===================================== */
+/* 2 FIGURA - PULSUOJANTIS APSKRITIMAS   */
+/* ===================================== */
+
+.pulsuojantis-apskritimas {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #71152e,
+    #d84b79
+  );
+
+  box-shadow: 0 0 15px #a3285070;
+
+  animation: pulsavimas 2s ease-in-out infinite;
+}
+
+/* Pulsavimo animacija */
+@keyframes pulsavimas {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.25);
+    opacity: 0.65;
+  }
+}
+
+/* Animaciju isjungimas pagal vartotojo nustatymus */
+@media (prefers-reduced-motion: reduce) {
+  .besisukantis-ziedas,
+  .pulsuojantis-apskritimas {
+    animation: none;
+  }
+}
+
+/* Navigacijos veikimo pataisymas */
+#header {
+  z-index: 9999;
+}
+
+#navmenu {
+  position: relative;
+  z-index: 10000;
+}
+
+#navmenu a {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* Navigacijos ikonu paspaudimo taisymas */
+
+#header {
+  z-index: 99999 !important;
+}
+
+#navmenu {
+  position: relative;
+  z-index: 99999 !important;
+}
+
+#navmenu ul,
+#navmenu li {
+  position: relative;
+  pointer-events: auto !important;
+}
+
+#navmenu a {
+  position: relative;
+  pointer-events: auto !important;
+  cursor: pointer;
+}
