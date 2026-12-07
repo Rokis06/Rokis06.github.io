@@ -1,0 +1,98 @@
+/* 12 laboratorinis darbas – vyšniniai dinaminės kanban lentos elementai. */
+#kompetencijos .ld12-help {
+  display: block;
+  color: #805468;
+  margin-top: 7px;
+  font-size: .78rem;
+  line-height: 1.4;
+}
+#kompetencijos .ld12-possible {
+  margin: 10px 0 0;
+  font-size: .9rem;
+  color: #704557;
+}
+#kompetencijos .ld12-count {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 24px;
+  min-height: 24px;
+  margin-left: 5px;
+  border-radius: 100px;
+  font-size: .85rem;
+  font-weight: 700;
+  background: #8b153d;
+  color: white;
+}
+#kompetencijos .ld12-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 50px;
+}
+#kompetencijos .ld12-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 14px;
+  background: #fff4f7;
+  border: 1px solid #ebafc5;
+  border-left: 3px solid #8b153d;
+  border-radius: 11px;
+  box-shadow: 0 3px 12px rgba(90, 11, 41, .07);
+}
+#kompetencijos .ld12-card h5 { margin: 0; color: #731034; }
+#kompetencijos .ld12-xp-badge {
+  display: inline-block;
+  font-size: .8rem;
+  background: #8b153d;
+  color: white;
+  border-radius: 20px;
+  padding: 3px 11px;
+  white-space: nowrap;
+}
+#kompetencijos .ld12-select-label {
+  font-weight: 600;
+  font-size: .88rem;
+  margin: 0;
+}
+#kompetencijos .ld12-state-select {
+  width: 100%;
+  padding: 7px 9px;
+  border: 1px solid #c9819d;
+  border-radius: 7px;
+  background-color: white;
+  color: #4b1d2d;
+  cursor: pointer;
+}
+#kompetencijos .ld12-state-select:focus-visible,
+#kompetencijos .ld12-reset:focus-visible {
+  outline: 3px solid #ca688d;
+  outline-offset: 2px;
+}
+#kompetencijos #ld12-progress-fill {
+  transition: width .28s ease;
+}
+#kompetencijos .ld12-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#kompetencijos .ld12-reset {
+  padding: 9px 16px;
+  border: 1px solid #8b153d;
+  border-radius: 10px;
+  background: #8b153d;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+#kompetencijos .ld12-reset:hover { background: #6e1032; }
+#kompetencijos #ld12-message { color: #704557; font-size: .86rem; }
+@media (max-width: 700px) {
+  #kompetencijos .ld12-actions { align-items: stretch; }
+  #kompetencijos .ld12-reset { width: 100%; }
+}

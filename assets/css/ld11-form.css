@@ -1,0 +1,49 @@
+/* 11 laboratorinio darbo forma. Kitos svetainės dalys nekeičiamos. */
+#contact .ld11-card {
+  background: rgba(255, 245, 249, 0.26);
+  border-color: #e6a9be !important;
+  border-radius: 14px !important;
+}
+#contact #cv-form .form-control {
+  border: 1px solid #d6b5c0;
+  border-radius: 9px;
+  padding: 10px 12px;
+}
+#contact #cv-form .form-control:focus {
+  border-color: #8b153d;
+  box-shadow: 0 0 0 .2rem rgba(139, 21, 61, .13);
+}
+#contact .btn-primary {
+  background-color: #8b153d;
+  border-color: #8b153d;
+  color: #fff;
+}
+#contact .btn-primary:hover:not(:disabled) {
+  background-color: #6c0d2f;
+  border-color: #6c0d2f;
+}
+#contact #siusti:disabled {
+  background: #c8a5b2;
+  border-color: #c8a5b2;
+  color: white;
+  opacity: .85;
+  cursor: not-allowed;
+}
+#contact #isvalyti {
+  border-color: #8b153d;
+  color: #8b153d;
+}
+#contact #isvalyti:hover {
+  background: #8b153d;
+  color: white;
+}
+#contact #form-average:not(:empty) {
+  color: #8b153d;
+  font-size: 1.18rem;
+  font-weight: 700;
+}
+#contact #form-result:not(:empty) {
+  border-top: 1px solid #e6a9be;
+  padding-top: 15px;
+}
+#contact .ld11-results dd { overflow-wrap: anywhere; }

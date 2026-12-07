@@ -28,6 +28,8 @@
   
 <link href="assets/css/main.css" rel="stylesheet">
 <link href="assets/css/custom.css" rel="stylesheet">
+<link href="assets/css/ld11-form.css" rel="stylesheet">
+<link href="assets/css/ld12-skills.css" rel="stylesheet">
 
 
   <!-- =======================================================
@@ -39,7 +41,7 @@
   ======================================================== -->
 </head>
 
-<body class="index-page">
+<body class="index-page" data-ld11-ld12="2026-12-07">
 
   <header id="header" class="header d-flex flex-column justify-content-center">
 
@@ -552,9 +554,10 @@
 </div>
 <!-- Medijos irasu pabaiga -->
 
-      </div>
+</div><!-- /Services container -->
+</section><!-- /Services Section -->
 
-    <!-- Contact Section -->
+  
   
 <!-- Kompetenciju pazangos skiltis -->
 <section id="kompetencijos" class="section">
@@ -574,132 +577,74 @@
 <h3>Mano įgūdžių pažangos lenta</h3>
 <p>Elektros energetikos inžinerijos kompetencijos</p>
 
-<!-- XP, lygis ir rangas -->
+<!-- 12 LD: dinamiskai atnaujinami XP, lygis ir rangas -->
 <div class="xp-rodikliai">
-
   <div class="xp-kortele">
     <h4>Bendra patirtis</h4>
-    <strong>360 XP</strong>
+    <strong id="ld12-xp">0 XP</strong>
+    <small class="ld12-help">XP skiriami tik už atliktus įgūdžius</small>
   </div>
-
   <div class="xp-kortele">
     <h4>Esamas lygis</h4>
-    <strong>4 lygis</strong>
+    <strong id="ld12-level">1 lygis</strong>
   </div>
-
   <div class="xp-kortele">
     <h4>Rangas</h4>
-    <strong>Profesionalas</strong>
+    <strong id="ld12-rank">Pradedantysis</strong>
   </div>
-
 </div>
 
-<!-- XP progreso juosta -->
+<!-- Progresas skaiciuojamas nuo dabartinio lygio pradzios iki kito lygio ribos -->
 <div class="xp-progresas">
-
   <h4>Patirties taškų progresas</h4>
-  <p>360 / 400 XP – 90 %</p>
-
+  <p id="ld12-progress-text">0 / 50 XP – 0 %</p>
   <div class="xp-juosta"
+       id="ld12-progress"
        role="progressbar"
-       aria-label="Patirties taškų progresas"
+       aria-label="Patirties taškų progresas einamajame lygyje"
        aria-valuemin="0"
-       aria-valuemax="400"
-       aria-valuenow="360">
-    <div class="xp-uzpildymas"></div>
+       aria-valuemax="50"
+       aria-valuenow="0">
+    <div class="xp-uzpildymas" id="ld12-progress-fill" style="width: 0%"></div>
   </div>
-
-  <p class="xp-pastaba">
-    Kitas pavyzdinis tikslas – 400 XP.
-  </p>
-
+  <p class="xp-pastaba" id="ld12-next-level">Kitas lygis – 50 XP.</p>
+  <p class="ld12-possible">Visų aštuonių įgūdžių vertė: <strong id="ld12-available">360 XP</strong>.</p>
 </div>
 
-<!-- Igudziu statistika -->
+<!-- 12 LD: dinamiskai atnaujinama statistika -->
 <div class="xp-statistika">
-
   <div class="stat-kortele">
     <h4>Visi įgūdžiai</h4>
-    <strong>8</strong>
+    <strong id="ld12-total">8</strong>
   </div>
-
   <div class="stat-kortele">
     <h4>Atlikta</h4>
-    <strong>3</strong>
+    <strong id="ld12-done">3</strong>
   </div>
-
   <div class="stat-kortele">
     <h4>Atlikta procentais</h4>
-    <strong>37,5 %</strong>
+    <strong id="ld12-done-percent">37,5 %</strong>
   </div>
-
 </div>
 
-<div class="kanban-lenta">
-
-  <!-- PLANUOJAMA -->
+<!-- 12 LD: korteles kuria assets/js/custom.js (nebera statiniu HTML korteliu) -->
+<div class="kanban-lenta" id="ld12-board">
   <div class="kanban-stulpelis planuojama">
-    <h4>Planuojama</h4>
-
-    <div class="igudzio-kortele">
-      <h5>SCADA sistemų valdymas</h5>
-      <p>Būsena: Planuojama</p>
-      <span>40 XP</span>
-    </div>
-
-    <div class="igudzio-kortele">
-      <h5>Energijos kaupimo sistemos</h5>
-      <p>Būsena: Planuojama</p>
-      <span>40 XP</span>
-    </div>
+    <h4>Planuojama <span class="ld12-count" id="ld12-count-planuojama">0</span></h4>
+    <div class="ld12-card-list" id="ld12-planuojama"></div>
   </div>
-
-  <!-- MOKOMASI -->
   <div class="kanban-stulpelis mokomasi">
-    <h4>Mokomasi</h4>
-
-    <div class="igudzio-kortele">
-      <h5>MATLAB modeliavimas</h5>
-      <p>Būsena: Mokomasi</p>
-      <span>50 XP</span>
-    </div>
-
-    <div class="igudzio-kortele">
-      <h5>KiCad PCB projektavimas</h5>
-      <p>Būsena: Mokomasi</p>
-      <span>50 XP</span>
-    </div>
-
-    <div class="igudzio-kortele">
-      <h5>Elektros tinklų modeliavimas</h5>
-      <p>Būsena: Mokomasi</p>
-      <span>50 XP</span>
-    </div>
+    <h4>Mokomasi <span class="ld12-count" id="ld12-count-mokomasi">0</span></h4>
+    <div class="ld12-card-list" id="ld12-mokomasi"></div>
   </div>
-
-  <!-- ATLIKTA -->
   <div class="kanban-stulpelis atlikta">
-    <h4>Atlikta</h4>
-
-    <div class="igudzio-kortele">
-      <h5>Python programavimas</h5>
-      <p>Būsena: Atlikta</p>
-      <span>40 XP</span>
-    </div>
-
-    <div class="igudzio-kortele">
-      <h5>Elektros grandinių analizė</h5>
-      <p>Būsena: Atlikta</p>
-      <span>50 XP</span>
-    </div>
-
-    <div class="igudzio-kortele">
-      <h5>AutoCAD brėžiniai</h5>
-      <p>Būsena: Atlikta</p>
-      <span>40 XP</span>
-    </div>
+    <h4>Atlikta <span class="ld12-count" id="ld12-count-atlikta">0</span></h4>
+    <div class="ld12-card-list" id="ld12-atlikta"></div>
   </div>
-
+</div>
+<div class="ld12-actions">
+  <button type="button" id="ld12-reset" class="ld12-reset">Atkurti pradines būsenas</button>
+  <span id="ld12-message" role="status" aria-live="polite">Jei šis tekstas nepasikeičia, patikrinkite, ar įkeltas assets/js/custom.js.</span>
 </div>
 
 
@@ -710,84 +655,101 @@
 <!-- Kompetenciju pazangos skilties pabaiga -->
 
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Kontaktai</h2>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4">
-            
-<div class="info-item d-flex">
-  <i class="bi bi-geo-alt flex-shrink-0"></i>
-  <div>
-    <h3>Miestas</h3>
-    <p>Vilnius, Lietuva</p>
+<!-- Contact Section -->
+<section id="contact" class="contact section">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Kontaktai</h2>
   </div>
-</div>
 
-<div class="info-item d-flex">
-  <i class="bi bi-mortarboard flex-shrink-0"></i>
-  <div>
-    <h3>Universitetas</h3>
-    <p>VILNIUS TECH</p>
-  </div>
-</div>
-
-<div class="info-item d-flex">
-  <i class="bi bi-github flex-shrink-0"></i>
-  <div>
-    <h3>GitHub</h3>
-    <p>
-      <a href="https://github.com/rokis06" target="_blank" rel="noopener noreferrer">
-        Mano GitHub profilis
-      </a>
-    </p>
-  </div>
-</div>
-
-
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <div class="info-item d-flex">
+          <i class="bi bi-geo-alt flex-shrink-0"></i>
+          <div>
+            <h3>Miestas</h3>
+            <p>Vilnius, Lietuva</p>
           </div>
-
-          <div class="col-lg-8">
-           
-<div class="p-4 border rounded">
-  <h3>Susisiekimas</h3>
-
-  <p>
-    Esu VILNIUS TECH elektros energetikos
-    inžinerijos studentas. Domiuosi energetikos
-    technologijomis, programavimu ir
-    inžineriniais projektais.
-  </p>
-
-  <p>
-    Mano projektus ir programavimo darbus
-    galite peržiūrėti GitHub platformoje.
-  </p>
-
-  <a href="https://github.com/rokis06"
-     target="_blank"
-     rel="noopener noreferrer"
-     class="btn btn-primary">
-    Peržiūrėti GitHub
-  </a>
-</div>
-
-                </div>
-
-              </div>
-            </form>
-          </div><!-- End Contact Form -->
-
         </div>
-
+        <div class="info-item d-flex">
+          <i class="bi bi-mortarboard flex-shrink-0"></i>
+          <div>
+            <h3>Universitetas</h3>
+            <p>VILNIUS TECH</p>
+          </div>
+        </div>
+        <div class="info-item d-flex">
+          <i class="bi bi-github flex-shrink-0"></i>
+          <div>
+            <h3>GitHub</h3>
+            <p><a href="https://github.com/rokis06" target="_blank" rel="noopener noreferrer">Mano GitHub profilis</a></p>
+          </div>
+        </div>
       </div>
 
-    </section><!-- /Contact Section -->
+      <div class="col-lg-8">
+        <div class="p-4 border rounded ld11-card">
+          <h3>Susisiekimas</h3>
+          <p>Esu VILNIUS TECH elektros energetikos inžinerijos studentas. Domiuosi energetikos technologijomis, programavimu ir inžineriniais projektais.</p>
+          <p>Mano projektus ir programavimo darbus galite peržiūrėti GitHub platformoje.</p>
+          <a href="https://github.com/rokis06" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Peržiūrėti GitHub</a>
+
+          <hr class="my-4">
+          <h3>Įvertinkite mano CV svetainę</h3>
+          <form id="cv-form" class="row g-3 mt-2" novalidate>
+            <div class="col-md-6">
+              <label class="form-label" for="vardas">Vardas</label>
+              <input class="form-control" type="text" id="vardas" autocomplete="given-name" required>
+              <div class="invalid-feedback" id="error-vardas"></div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="pavarde">Pavardė</label>
+              <input class="form-control" type="text" id="pavarde" autocomplete="family-name" required>
+              <div class="invalid-feedback" id="error-pavarde"></div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="email">El. paštas</label>
+              <input class="form-control" type="email" id="email" autocomplete="email" required>
+              <div class="invalid-feedback" id="error-email"></div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="telefonas">Telefono numeris</label>
+              <input class="form-control" type="tel" inputmode="numeric" id="telefonas" placeholder="+370 6xx xxxxx" maxlength="14" autocomplete="tel" required>
+              <div class="invalid-feedback" id="error-telefonas"></div>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="adresas">Adresas</label>
+              <input class="form-control" type="text" id="adresas" autocomplete="street-address" required>
+              <div class="invalid-feedback" id="error-adresas"></div>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label" for="q1">Svetainės dizainas (1–10)</label>
+              <input class="form-control" type="number" id="q1" min="1" max="10" step="1" required>
+              <div class="invalid-feedback" id="error-q1"></div>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label" for="q2">Informacijos aiškumas (1–10)</label>
+              <input class="form-control" type="number" id="q2" min="1" max="10" step="1" required>
+              <div class="invalid-feedback" id="error-q2"></div>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label" for="q3">Bendras įvertinimas (1–10)</label>
+              <input class="form-control" type="number" id="q3" min="1" max="10" step="1" required>
+              <div class="invalid-feedback" id="error-q3"></div>
+            </div>
+            <div class="col-12 d-flex gap-2 flex-wrap mt-3">
+              <button type="submit" class="btn btn-primary" id="siusti" disabled>Siųsti</button>
+              <button type="reset" class="btn btn-outline-secondary" id="isvalyti">Išvalyti</button>
+            </div>
+          </form>
+          <div id="form-result" class="mt-4" aria-live="polite"></div>
+          <div id="form-average" class="mt-3" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><!-- /Contact Section -->
+
 
   </main>
 
@@ -843,6 +805,8 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+
+<script src="assets/js/custom.js"></script>
 
 </body>
 
